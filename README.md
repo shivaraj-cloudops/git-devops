@@ -14,7 +14,7 @@ Preserves the old learning reference, without presenting it as a completed autom
 
 ## Getting started
 
-For a small source-based Git practice exercise, see [version-control-system](https://github.com/shivarajknr1997-hub/version-control-system).
+For a small source-based Git practice exercise, see [version-control-system](https://github.com/shivaraj-cloudops/version-control-system).
 
 ## Status & limitations
 
@@ -26,4 +26,4 @@ Restored public fork of [git-devops](https://github.com/shivarajkonnur45/git-dev
 
 ---
 
-[Repository directory and engineering profile](https://github.com/shivarajknr1997-hub)
+[Repository directory and engineering profile](https://github.com/shivaraj-cloudops)
